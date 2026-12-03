@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',wait_for_update:500});
+gtag('set','ads_data_redaction',true);
+var BU_CV=2;function buRead(){var r=localStorage.getItem('bu_consent');if(!r)return null;var c=JSON.parse(r);if(!c||c.v!==BU_CV||!(Date.now()-Date.parse(c.at)<365*864e5))return null;return c}
+function buMap(c){var g=function(v){return v?'granted':'denied'};return{analytics_storage:g(c.s),ad_storage:g(c.m),ad_user_data:g(c.m),ad_personalization:g(c.m),functionality_storage:g(c.p),personalization_storage:g(c.p)}}
+try{var c=buRead();if(c)gtag('consent','update',buMap(c))}catch(e){}
+dataLayer.push({page_type:'beudyami_india'});</script>
+<title>BeUdyami · Your Idea, Your Business — Websites, Management, Commerce &amp; Tax Kavach</title>
+<meta name="description" content="BeUdyami is an Indian business enablement and technology platform based in Kolkata. Business websites, business management, digital commerce and Tax Kavach GST &amp; compliance for entrepreneurs and SMEs Pan-India.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://beudyami.com/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BeUdyami · Your Idea, Your Business">
+<meta property="og:description" content="Business Websites, Business Management, Digital Commerce &amp; Tax Kavach compliance — built in Kolkata for Indian startups and SMEs Pan-India.">
+<meta property="og:url" content="https://beudyami.com/">
+<meta property="og:image" content="/assets/img/beudyami-studio.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/beudyami-studio.jpg">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/assets/fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:104%;ascent-override:90%;descent-override:22%}
+:root{--ink:#141414;--paper:#fff;--soft:#f4f4f1;--line:#dcdcd8;--mute:#6b6b6b;--accent:#FFE93D;--blue:#0072E3;--amber:#FFE93D;--orange:#FF5C38;--green:#1BB94A;--g:32px;--r:10px;
+ --display:Archivo,"Archivo Fallback",Arial,sans-serif;--text:"Schibsted Grotesk",Arial,sans-serif;--mono:"Schibsted Grotesk",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--text);transition:background-color .7s ease;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-60px;z-index:300;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}.skip:focus{top:16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mono{font:500 12px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.wrap{padding:0 var(--g)}
+.dsp{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:.95}
+
+/* buttons: bordered pill label + square amber arrow, like a key and its keycap */
+.btn{display:inline-flex;align-items:stretch;gap:4px;height:34px;font:500 12.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.btn>span{display:flex;align-items:center;gap:8px;padding:0 12px;border:1.3px solid currentColor;border-radius:4px;background:var(--paper);color:var(--ink);transition:background .25s,color .25s}
+.btn>span img{width:14px;height:14px;transition:filter .25s}
+.btn>i{display:grid;place-items:center;width:34px;border-radius:4px;background:var(--accent);color:var(--ink);font-style:normal;font-size:15px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.btn:hover>span{background:var(--ink);color:#fff;border-color:var(--ink)}.btn:hover>span img{filter:invert(1)}.btn:hover>i{transform:translateX(3px)}
+.btn.lg{height:44px;font-size:13px}.btn.lg>i{width:44px}
+.dark .btn>span{background:transparent;color:#fff;border-color:#fff}.dark .btn:hover>span{background:#fff;color:var(--ink)}.dark .btn>span img{filter:invert(1)}.dark .btn:hover>span img{filter:none}
+.chip{display:inline-flex;align-items:center;height:34px;padding:0 12px;border:1.3px solid var(--ink);border-radius:4px;font:500 12.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;background:var(--paper);transition:background .25s,color .25s}
+.chip:hover{background:var(--ink);color:#fff}
+.ic{display:inline-flex;align-items:center;gap:8px}.ic img{width:14px;height:14px;transition:filter .2s}.chip.ic:hover img,.ask .bar button:hover img{filter:invert(1)}
+
+/* loader */
+.ld{position:fixed;inset:0;z-index:400;pointer-events:none}
+.ld-w{position:absolute;left:0;right:0;bottom:0;height:120%;transform:translateY(100%)}
+.ld-w svg{position:absolute;left:0;top:-79px;width:100%;height:80px}
+.ld-w .fill{position:absolute;inset:0;background:var(--accent)}
+.ld-t{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--ink);opacity:0}
+.ld-t b{font:700 clamp(56px,10vw,150px)/.9 var(--display);letter-spacing:-.04em}
+.ld-t span{margin-top:14px;font:500 13px var(--text);letter-spacing:.02em}
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:20px var(--g);pointer-events:none;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hd>*{pointer-events:auto}
+.hd.up{transform:translateY(-110%)}
+.brand{display:flex;align-items:center;gap:12px;font:700 clamp(20px,2.22vw,32px)/1 var(--display);letter-spacing:-.03em;text-transform:uppercase;color:var(--ink);transition:color .3s}
+.brand img{height:clamp(30px,3vw,40px);width:auto;transition:filter .3s}
+.hd.inv .brand{color:#fff}.hd.inv .brand img{filter:brightness(0) invert(1)}
+.hd nav{display:flex;gap:14px;align-items:center}
+.hd .btn b{font-weight:inherit}.hd .sm-t{display:none}
+@media(max-width:820px){.brand{white-space:nowrap;font-size:16px;gap:8px}.brand img{height:24px}.hd nav{gap:8px}.hd nav .chip{display:none}.hd .lg-t{display:none}.hd .sm-t{display:inline}.hd{padding:16px}.brand{font-size:17px}}
+
+/* floating ask-AI bar */
+.aibar{position:fixed;left:var(--g);bottom:24px;z-index:80;display:flex;align-items:center;gap:6px;height:40px;padding:0 6px 0 14px;background:var(--paper);border:1.3px solid var(--line);border-radius:6px;transition:opacity .3s,transform .4s}
+.aibar .mono{font-size:11.5px;margin-right:6px}
+.ai{display:grid;place-items:center;width:28px;height:28px;border-radius:4px;font:700 11px/1 var(--mono);transition:background .2s,color .2s}
+.ai img{width:16px;height:16px;transition:filter .2s}.ai:hover{background:var(--ink);color:#fff}.ai:hover img{filter:invert(1)}
+body:has(.cc:not([hidden])) .aibar,body.atft .aibar,body.aiaway .aibar,body.indeck .aibar{opacity:0;pointer-events:none;transform:translateY(10px)}
+@media(max-width:820px){.aibar .mono{display:none}.aibar{padding-left:6px;left:16px;bottom:16px}}
+
+/* ---------- 1. hero: one line, the work scattered around it ---------- */
+.hw{position:relative}
+.hero{position:sticky;top:0;z-index:0;height:100svh;min-height:640px;display:grid;place-items:center;overflow:hidden}
+.wk{z-index:2}
+.hero-c{position:relative;z-index:3;text-align:center;max-width:min(780px,90vw);pointer-events:none}.hero-c a{pointer-events:auto}
+.hero-k{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;margin-bottom:18px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink)}
+.hero-k i{width:7px;height:7px;border-radius:50%;background:#1BB94A}
+.hero h1{font-size:clamp(30px,3.34vw,64px);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.dsp .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em;margin:0 -.04em -.1em}
+.dsp .w>span{display:inline-block;transform-origin:0 100%}
+.hero p{max-width:650px;margin:20px auto 0;font-size:16px;line-height:1.5;color:#222;text-wrap:balance}
+.hero .ctas{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.tiles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.tile{position:absolute;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.06);will-change:transform}
+.tile.tme{border-radius:6px;background:#FFF8D6}
+.tile img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.tile.far img{opacity:.6;filter:saturate(.85)}
+.hero{touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.hero.grab .tile{transition:box-shadow .3s}.hero.grab .tile{box-shadow:0 22px 40px -22px rgba(0,0,0,.35)}
+/* labelled cursor: shows only over things it explains (drag the desk, open a row, visit a site) */
+.cur{position:fixed;left:0;top:0;z-index:200;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;text-align:center;font:500 11.5px/1.1 var(--mono);letter-spacing:.07em;text-transform:uppercase;pointer-events:none;transform:scale(0)}
+@media(hover:hover) and (pointer:fine){[data-cursor]{cursor:none}[data-cursor] a,[data-cursor] button,[data-cursor] input,[data-cursor] textarea{cursor:pointer}}
+.cur.ink{background:var(--ink);color:#fff}
+.cur{transition:scale .35s cubic-bezier(.2,.8,.2,1),background-color .3s,box-shadow .3s,color .2s}.cur.ring{scale:.42;background:transparent;box-shadow:inset 0 0 0 4px var(--accent);color:transparent}
+@media not all and (hover:hover){.cur{display:none}}
+.q{touch-action:none;transition:rotate .6s cubic-bezier(.2,.8,.2,1)}
+.scroll{position:absolute;right:var(--g);bottom:24px;z-index:4;display:flex;align-items:center;gap:12px}
+.scroll i{display:grid;place-items:center;width:32px;height:32px;border-radius:4px;background:var(--accent);font-style:normal}
+@media(max-width:820px){.tile:not(.p){display:none}.tile.p{left:var(--pl)!important;top:var(--pt)!important;right:auto!important;width:var(--pw)!important;height:var(--ph)!important}.hero-c{padding-top:110px}.scroll{display:none}}
+
+/* ---------- 2. WORK: the word opens into the films ---------- */
+.wk{position:relative;height:420vh;background:#000}
+.wk-pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.wk-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.wk-v.on{opacity:1}
+.wk-mask{position:absolute;inset:0;z-index:2;background:#fff;mix-blend-mode:screen;display:grid;place-items:center;will-change:opacity}
+.wk-mask span{font:900 clamp(64px,22vw,460px)/.8 var(--display);font-stretch:112%;letter-spacing:-.04em;color:#000;will-change:transform;white-space:nowrap}
+.wk-cap{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:96px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;color:#fff;opacity:0}
+.wk-cap b{display:block;font:700 clamp(28px,3.4vw,56px)/1 var(--display);letter-spacing:-.03em}
+.wk-cap small{display:block;margin-top:8px;font-size:15px;opacity:.85}
+.wk-shade{position:absolute;inset:auto 0 0;height:40%;z-index:1;background:linear-gradient(transparent,rgba(0,0,0,.55));opacity:0}
+
+/* ---------- 3. the sites, one job each ---------- */
+.sites{background:transparent;color:#fff;padding:120px var(--g) 140px}
+body.night{background:var(--ink)}
+.sites h2{font-size:clamp(48px,7.4vw,124px);max-width:12ch}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px;margin-top:80px;row-gap:110px}
+.card{display:block}
+.card .media{position:relative;border-radius:var(--r);overflow:hidden;background:#222;aspect-ratio:16/9}
+.card .media img,.card .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.card:hover .media img,.card:hover .media video{transform:scale(1.035)}
+.card h3{margin-top:22px;font:700 clamp(26px,2.4vw,40px)/1 var(--display);letter-spacing:-.03em}
+.card p{margin-top:10px;max-width:56ch;color:#b9b9b9;font-size:16px}
+.card .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.card .tags span{padding:6px 10px;border:1px solid #3a3a3a;border-radius:4px;font:500 11px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:#cfcfcf}
+.card .live{color:var(--accent)}
+.c-big{grid-column:1/11}.c-off{grid-column:3/13}.c-l{grid-column:1/7}.c-r{grid-column:7/13}
+.c-r{margin-top:160px}
+.sites .more{display:flex;justify-content:flex-end;margin-top:90px}
+@media(max-width:820px){.grid{grid-template-columns:1fr;row-gap:70px}.c-big,.c-off,.c-l,.c-r{grid-column:1}.c-r{margin-top:0}.sites{padding:90px 16px 100px}}
+
+/* the deck: one project per screen, each slides over the last */
+.sites{padding-bottom:60px}
+.sites-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g);flex-wrap:wrap}
+.sites-hd p{max-width:420px;color:#b9b9b9;font-size:16px}
+.deck{margin-top:70px}
+.pn{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:56px 0 28px}
+.pn-in{position:relative;width:100%;height:100%;border-radius:16px;overflow:hidden;background:#0b0b0b;transform-origin:50% 0;will-change:transform,filter;box-shadow:0 -30px 60px -30px rgba(0,0,0,.8)}
+.pn-in img,.pn-in video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pn-in video{opacity:0;transition:opacity .8s}.pn-in video.ready{opacity:1}
+.pn-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0,transparent 22%,transparent 50%,rgba(0,0,0,.78) 100%);pointer-events:none}
+.pn-top{position:absolute;z-index:2;left:28px;right:28px;top:22px;display:flex;justify-content:space-between;color:#fff}
+.pn-bt{position:absolute;z-index:2;left:28px;right:28px;bottom:26px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end;color:#fff}
+.pn h3{font:700 clamp(40px,6.4vw,112px)/.92 var(--display);font-stretch:100%;letter-spacing:-.04em}
+.pn-meta{justify-self:end;max-width:460px;padding:18px 20px;border-radius:12px;background:rgba(20,20,20,.46);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.14)}
+.pn-meta p{font-size:15.5px;line-height:1.5;color:#e9e9e9}
+.pn-meta .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pn-meta .tags span{padding:6px 9px;border:1px solid rgba(255,255,255,.3);border-radius:4px;font:500 10.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.pn-meta .tags .live{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.pn-bar{position:absolute;z-index:2;left:0;bottom:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+@media(max-width:820px){.pn{padding:64px 0 16px}.pn-top{left:16px;right:16px;top:14px}.pn-bt{left:16px;right:16px;bottom:16px;grid-template-columns:1fr;gap:14px}.pn-meta{justify-self:stretch;padding:14px}.pn-meta p{font-size:14px}}
+/* more work: a grid of cards; each film plays while you hover it */
+.mg{margin-top:120px}
+.mg-h{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid #333;color:#9a9a9a}
+.mg-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px;margin-top:28px}
+.gc-m{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#222}
+.gc-m img,.gc-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.gc-m video{opacity:0}.gc.play .gc-m video{opacity:1}
+.gc:hover .gc-m img,.gc:hover .gc-m video{transform:scale(1.04)}
+.gc-t{display:grid;grid-template-columns:40px 1fr;gap:10px;margin-top:16px}
+.gc-t .mono{color:#7d7d7d;padding-top:5px}
+.gc h4{font:700 clamp(20px,1.7vw,26px)/1.1 var(--display);letter-spacing:-.02em;color:#fff}
+.gc p{margin-top:6px;color:#9d9d9d;font-size:14px}
+@media(max-width:1000px){.mg-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.mg{margin-top:72px}.mg-h{padding-bottom:14px}
+ .mg-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:16px;gap:12px;margin:20px -16px 0;padding:0 16px 8px;scrollbar-width:none;overscroll-behavior-x:contain}.mg-g::-webkit-scrollbar{display:none}
+ .gc{flex:0 0 84%;scroll-snap-align:start;background:#1c1c1c;border-radius:12px;overflow:hidden}
+ .gc-m{border-radius:0;aspect-ratio:16/11}
+ .gc-t{display:block;margin:0;padding:14px 16px 18px}
+ .gc-t .mono{display:block;padding:0;margin-bottom:6px;font-size:11px;color:#FFE93D}
+ .gc h4{font-size:20px;line-height:1.15}
+ .gc p{font-size:13px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .mg-dots{display:flex;gap:6px;justify-content:center;margin-top:16px}.mg-dots i{width:6px;height:6px;border-radius:3px;background:#444;transition:width .3s,background .3s}.mg-dots i.on{width:20px;background:#FFE93D}}
+@media(min-width:821px){.mg-dots{display:none}}
+/* ---------- 4. your idea, your business ---------- */
+.dec{padding:140px var(--g) 60px}
+.dec .row{display:flex;align-items:center;gap:28px;margin-bottom:28px}
+.dec .row.rev{flex-direction:row-reverse}
+.dec .wd{font-size:clamp(40px,7.6vw,128px);word-spacing:.16em;letter-spacing:-.025em;text-transform:uppercase;white-space:nowrap;flex:0 0 auto}
+.dec .strip{flex:1 1 auto;height:clamp(54px,8.6vw,136px);border-radius:var(--r);overflow:hidden;min-width:0}
+.dec .strip img{width:100%;height:100%;object-fit:cover}
+.dec .head{flex:0 0 auto;position:relative;margin:0 0 0 1%;align-self:flex-end;height:clamp(64px,10.8vw,170px);aspect-ratio:1.2/1;border-radius:var(--r);overflow:hidden;background:#fff}
+.dec .head img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.dec .face{flex:0 0 auto;width:clamp(70px,10vw,170px);height:clamp(54px,8.6vw,136px);border-radius:var(--r);overflow:hidden}
+.dec .face img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+@media(max-width:820px){.svc-in .svc-from{grid-column:auto;margin-top:0}.dec{padding:90px 16px 40px}.dec .row{gap:12px;margin-bottom:12px}.dec .wd{font-size:8.6vw}.dec .face{display:none}.dec .strip{height:13vw}}
+
+/* ---------- 5. services, as the problems they fix ---------- */
+.svc{padding:60px 0 120px}
+.svc-in{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:0 var(--g) 70px}
+.svc-in h2{font-size:clamp(28px,2.6vw,40px);letter-spacing:-.03em}
+.svc-in p{max-width:560px;color:#333;font-size:17px}
+.sv{border-top:1px solid var(--line)}
+.sv:last-child{border-bottom:1px solid var(--line)}
+.sv-h{position:relative;display:block;width:100%;overflow:hidden;padding:26px 0;text-align:left}
+.track{display:flex;width:max-content;align-items:center;will-change:transform}
+.track span{display:flex;align-items:center;gap:clamp(26px,3vw,54px);padding-right:clamp(26px,3vw,54px);font:700 clamp(44px,7vw,116px)/1 var(--display);font-stretch:100%;letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap;color:var(--ink);-webkit-text-stroke:1.5px var(--ink);transition:color .45s cubic-bezier(.2,.8,.2,1)}
+.track img{height:.92em;width:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.08));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+/* hover: the words go hollow and the icon turns, so the row reads as something to open */
+@media(hover:hover){.sv-h:hover .track span{color:transparent}.sv-h:hover .track img{transform:rotate(-18deg) scale(1.08)}}
+.sv-h:focus-visible .track span{color:transparent}
+.sv.open .track span{color:transparent;-webkit-text-stroke-color:var(--mute)}
+.sv-h::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(220px,30vw);background:linear-gradient(90deg,rgba(255,255,255,0),#fff 62%);pointer-events:none;z-index:1}
+.sv-tg{position:absolute;right:var(--g);top:50%;z-index:2;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 26px/1 var(--text);transition:transform .6s cubic-bezier(.2,.8,.2,1),background .3s}
+.sv.open .sv-tg{transform:rotate(45deg);background:var(--accent);color:var(--ink)}
+.sv-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,.95fr);gap:var(--g);padding:0 var(--g);height:0;overflow:hidden}
+.sv-b>div{padding:8px 0 56px}
+.sv-b .mono{display:block;color:var(--mute);margin-bottom:14px}
+.sv-b h3{font:700 clamp(28px,2.8vw,46px)/1.02 var(--display);letter-spacing:-.03em;max-width:14ch}
+.sv-b .tx p{font-size:17px;line-height:1.55;color:#333;max-width:44ch}
+.sv-b .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.sv-b .tags span{padding:7px 10px;background:var(--soft);border-radius:4px;font:500 11.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.sv-m{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--soft)}
+.sv-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sv-m small{position:absolute;left:10px;bottom:10px;padding:5px 8px;border-radius:4px;background:rgba(255,255,255,.92);font:500 10.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.sv-p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:18px 0 18px;padding-bottom:16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sv-p b{font:700 clamp(26px,2.4vw,38px)/1 var(--display);letter-spacing:-.03em}
+.sv-p .mono{margin:0}
+.svc-in .svc-from{grid-column:2;margin-top:4px;font-size:17px;color:var(--ink)}.svc-from b{background:#FFE93D;padding:0 .2em;font-weight:600}
+@media(max-width:820px){.svc-in{grid-template-columns:1fr;padding:0 16px 40px}.sv-h{padding:18px 0}.sv-tg{width:36px;height:36px;margin-top:-18px;right:16px;font-size:20px}
+ .sv-b{grid-template-columns:1fr;padding:0 16px;gap:0}.sv-b>div{padding:4px 0 22px}.sv-b>div:last-child{padding-bottom:40px}}
+
+/* ---------- 6. one platform ---------- */
+.me{padding:120px var(--g)}
+.me h2{font-size:clamp(46px,8.34vw,150px);line-height:.95}
+.me-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-top:48px}
+.me-ph{border-radius:8px;overflow:hidden;background:#FFF8D6;aspect-ratio:443/553}
+.me-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;scale:1;transform-origin:50% 50%}
+.tools{display:grid;gap:10px;margin-top:22px}
+.tools>div{display:flex;justify-content:space-between;align-items:center;gap:12px;height:56px;padding:0 18px;border:1.3px solid var(--line);border-radius:8px;transition:border-color .3s}
+.tools>div:hover{border-color:var(--ink)}
+.tools b{font:500 13px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.tis{display:flex;align-items:center;gap:22px}
+.ti{position:relative;display:grid;place-items:center;height:22px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.ti img{width:20px;height:20px}
+.ti.twm{font:600 11.5px/1 var(--mono);letter-spacing:.02em;color:var(--ink)}
+.ti::after{content:attr(data-t);position:absolute;bottom:calc(100% + 10px);left:50%;transform:translate(-50%,4px);padding:5px 8px;border-radius:4px;background:var(--ink);color:#fff;font:500 10.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.ti:hover{transform:translateY(-2px)}.ti:hover::after{opacity:1;transform:translate(-50%,0)}
+@media(max-width:820px){.tis{gap:16px}.tools>div{padding:0 14px}}
+.me-t{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr auto auto;column-gap:24px}
+.me-t .stats{grid-row:4}.me-q{grid-column:1/-1;grid-row:3;align-self:center;max-width:none!important;margin:clamp(48px,5vw,80px) 0;font:700 clamp(28px,3vw,48px)/1.08 var(--display)!important;letter-spacing:-.025em;word-spacing:.08em;color:var(--ink)!important}.me-q em{font-style:normal;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}.me-t .btn{grid-row:5}
+.me-t h3{grid-column:1/-1;font:700 clamp(24px,2.22vw,32px)/1.08 var(--display);letter-spacing:-.03em;max-width:34ch;margin-bottom:34px}
+.me-t p{font-size:clamp(16px,1.25vw,18px);line-height:1.55;color:#222;max-width:31em}
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-self:start}
+.pl{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border:1.3px solid var(--line);border-radius:999px;font:500 13px/1 var(--text);transition:border-color .3s,transform .3s}.pl:hover{border-color:var(--ink);transform:translateY(-2px)}.pl img{width:18px;height:18px}.pl i{font:700 12px/1 var(--mono);font-style:normal}
+.me-t .p2{grid-column:2;margin-top:clamp(60px,6.5vw,96px)}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-top:clamp(40px,5vw,72px)}
+.stats div{padding:18px 0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}
+.stats b{display:block;font:700 32px/1 var(--display);letter-spacing:-.03em}
+.stats span{display:block;margin-top:6px;max-width:34ch;font:500 12px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.me-t .btn{grid-column:1/-1;justify-self:start;margin-top:14px}
+@media(max-width:820px){.me{padding:90px 16px}.me-g,.me-t{grid-template-columns:1fr}.me-t .p2{grid-column:1;margin-top:18px}.me-t{grid-template-rows:none}.me-q{grid-row:auto!important;margin:36px 0!important}.me-t .stats,.me-t .btn{grid-row:auto}.me-t h3{margin-bottom:22px}.stats{grid-template-columns:1fr 1fr;column-gap:16px}}
+
+/* ---------- 7. Indian MSME conceptual scenarios ---------- */
+.tw{position:relative;padding-bottom:40svh}
+.tw-pin{position:sticky;top:0;height:100svh;display:grid;place-items:center;z-index:1;pointer-events:none}
+.tw h2{font-size:clamp(48px,7.2vw,120px);text-align:center;color:var(--ink);will-change:opacity}
+.tw-cards{position:relative;z-index:2;margin-top:-28svh}
+.q{--w:348px;--h:432px;position:relative;display:block;width:var(--w);height:var(--h);margin-left:calc((100% - var(--w) - 2 * var(--g)) * var(--x) + var(--g));rotate:var(--r);cursor:default;outline:0}
+.q.big{--w:384px;--h:468px}
+.q-f,.q-b{position:absolute;inset:0;border-radius:6px;transition:opacity .28s ease}
+.q-f{display:flex;flex-direction:column;padding:10px 10px 0;background:#fff;border:1px solid #e4e4e0;box-shadow:0 1px 2px rgba(0,0,0,.04);clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),calc(100% - 30px) 100%,0 100%)}
+.q-f::after{content:"";position:absolute;right:0;bottom:0;width:30px;height:30px;background:linear-gradient(135deg,var(--ink) 50%,transparent 50%);border-top-left-radius:3px}
+.q-f .ph{flex:0 0 auto;aspect-ratio:1;border-radius:4px;background:var(--pbg,#f4f4f1);display:grid;place-items:center;overflow:hidden}
+.q-f .gl{display:block;font:900 clamp(120px,11vw,170px)/.6 var(--display);color:var(--ink);padding-top:.32em;rotate:var(--gr,22deg);transition:rotate .9s cubic-bezier(.2,.8,.2,1)}
+.q-f b{margin:16px 6px 0;font:700 22px/1.1 var(--display);letter-spacing:-.02em}
+.q-f small{display:flex;justify-content:space-between;align-items:center;margin:8px 34px 0 6px;color:var(--mute);font-size:13.5px}
+.q-b{display:flex;flex-direction:column;justify-content:space-between;padding:26px 26px 24px;background:#171717;color:#fff;opacity:0}
+.q-b p{font:700 22px/1.18 var(--display);letter-spacing:-.02em}
+.q-b small{color:#9b9b9b;font-size:13.5px}
+@media(hover:hover){.q:hover .q-b{opacity:1}.q:hover .q-f{opacity:0}}
+.q:focus-visible .q-b,.q.on .q-b{opacity:1}.q:focus-visible .q-f,.q.on .q-f{opacity:0}
+@media(max-width:820px){.tw{padding-bottom:30svh}.tw-cards{margin-top:-30svh}.q,.q.big{--w:min(80vw,330px);--h:calc(var(--w) * 1.24)}.q{margin-left:calc((100% - var(--w) - 32px) * var(--x) + 16px);margin-bottom:24px}.q-b{padding:20px}}
+
+/* ---------- 8. ask your AI ---------- */
+.ask{background:var(--accent);padding:160px var(--g);text-align:center}
+.ask h2{font-size:clamp(46px,7vw,116px)}
+.ask>p{margin-top:18px;font-size:18px}
+.ask form{max-width:900px;margin:44px auto 0;background:#fff;border:1px solid #cfcfc4;border-radius:8px;text-align:left;overflow:hidden}
+.ask textarea{display:block;width:100%;min-height:110px;padding:20px 24px;border:0;resize:vertical;font:400 17px/1.5 var(--text);color:var(--ink);background:transparent}
+.ask textarea:focus{outline:0}
+.ask .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px 10px 20px;border-top:1px solid var(--line);flex-wrap:wrap}
+.ask .bar div{display:flex;gap:6px;flex-wrap:wrap}
+.ask .bar button{height:32px;width:32px;padding:0;justify-content:center;border:0;border-radius:4px;font:500 11.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;transition:background .2s,color .2s}
+.ask .bar button:hover{background:var(--ink);color:#fff}
+.eg{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:900px;margin:18px auto 0}.eg button{padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.55);font:500 13.5px var(--text);transition:background .2s}.eg button:hover{background:#fff}
+.ask .note{margin-top:16px;font:500 11.5px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;opacity:.7}
+@media(max-width:820px){.ask{padding:100px 16px}}
+
+/* ---------- 9. WhatsApp enquiry (booking) ---------- */
+.send{background:var(--ink);color:#fff;padding:150px var(--g)}
+.send-g{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);align-items:center}
+.send h2{font-size:clamp(56px,8vw,140px)}
+.send-g>div>p{margin-top:26px;max-width:480px;font-size:17px;color:#d4d4d4}
+.send-direct{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.send-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #3a3a3a;border-radius:6px;font:500 12px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.04)}
+.send-badge img{width:14px;height:14px;filter:invert(1)}
+.send-badge b{color:var(--accent);font-weight:600}
+.fm{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;row-gap:26px}
+.fm label{display:block}
+.fm .full{grid-column:1/-1}
+.fm .lb{display:block;font:600 12px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.fm input,.fm textarea,.fm select{display:block;width:100%;margin-top:10px;padding:10px 0 14px;background:transparent;border:0;border-bottom:1px solid #5b5b5b;color:#fff;font:400 16px/1.4 var(--text);border-radius:0;transition:border-color .2s}
+.fm select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center no-repeat;cursor:pointer}
+.fm select option{color:#000}
+.fm textarea{min-height:90px;resize:vertical}
+.fm input::placeholder,.fm textarea::placeholder{color:#8d8d8d}
+.fm input:focus,.fm textarea:focus,.fm select:focus{outline:0;border-color:var(--accent)}
+.fm .ok{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#d4d4d4}
+.fm .ok input{width:18px;height:18px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--accent)}
+.fm .ok a{color:#fff;border-bottom:1px solid}
+.fm .hp{position:absolute;left:-9999px}
+.fm .msg{grid-column:1/-1;min-height:1.4em;color:var(--accent);font-size:14.5px}
+.fm button.btn{justify-self:start}
+@media(max-width:820px){.send{padding:100px 16px}.send-g,.fm{grid-template-columns:1fr}}
+
+/* ---------- 10. let's talk ---------- */
+.ft{padding:90px var(--g) 30px}
+.lt{display:block;font:700 min(14vw,250px)/.82 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap;text-align:center}
+.ltw{display:inline-block;padding:0 .02em .06em;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;background-image:radial-gradient(30% 90% at 20% 50%,rgba(255,255,255,.35),transparent 70%),linear-gradient(100deg,#3E6FF0 0%,#6E8BF7 10%,#9B72CB 22%,#C86FB4 32%,#F07A8C 42%,#FF9F5A 52%,#FFE93D 60%,#F07A8C 70%,#9B72CB 80%,#5BB8F0 90%,#3E6FF0 100%);background-size:60% 100%,400% 100%;background-repeat:no-repeat,repeat;animation:ltflow 16s ease-in-out infinite alternate}
+@keyframes ltflow{0%{background-position:-40% 0,0% 0}50%{background-position:140% 0,55% 0}100%{background-position:40% 0,100% 0}}
+@media(prefers-reduced-motion:reduce){.ltw{animation:none}}
+.ft-g{display:grid;grid-template-columns:5fr 3fr 4fr;gap:var(--g);margin-top:46px;padding-top:46px;border-top:1px solid var(--line)}
+.ft h3{font:700 24px/1.1 var(--display);letter-spacing:-.02em;margin-bottom:18px}
+.ft .row{display:flex;flex-wrap:wrap;gap:10px}
+.ft .sm{margin-top:16px;color:var(--mute);font-size:14.5px;max-width:44ch}
+.ft nav a{display:table;margin-bottom:12px;font:700 clamp(28px,2.6vw,38px)/1 var(--display);letter-spacing:-.02em;text-transform:uppercase;border-bottom:2px solid}
+.ft .ct a{border-bottom:1px solid}
+.ft .ct p{margin-bottom:10px}
+.ft .ct small{display:block;color:var(--mute);margin:-6px 0 16px;font-size:14px}
+.ft .ct img{width:110px;border-radius:8px;margin-top:6px;background:#FFF8D6}
+.fl{display:flex;justify-content:space-between;gap:16px;margin-top:80px;font:500 11.5px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;flex-wrap:wrap}
+.fl button{font:inherit;letter-spacing:inherit;text-transform:inherit}
+@media(max-width:820px){.ft{padding:70px 16px 24px}.ft-g{grid-template-columns:1fr}}
+
+/* cookie card, in this page's look */
+.cc[hidden]{display:none}
+.cc{position:fixed;left:16px;bottom:16px;z-index:125;width:min(380px,calc(100vw - 32px));max-height:calc(100svh - 32px);overflow:auto;background:#fff;color:var(--ink);border:1.3px solid var(--ink);border-radius:8px;padding:18px}
+.cc .cck{display:flex;align-items:center;gap:6px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.cc .cck i{width:8px;height:8px;border-radius:2px;background:var(--c)}
+.cc h2{margin-top:10px;font:700 22px/1.1 var(--display);letter-spacing:-.02em}
+.cc .cct{margin:6px 0 14px;color:#444;font-size:13.5px}.cc .cct a{border-bottom:1px solid}
+.cc .ccg{display:none}.cc.open .ccg{display:grid;gap:8px;margin-bottom:14px}
+.cc .ccc{background:var(--soft);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;cursor:pointer}
+.cc .cch{display:flex;align-items:center;justify-content:space-between;gap:8px;font:700 14px var(--display)}
+.cc .ccd{font-size:11.5px;line-height:1.35;color:var(--mute)}
+.cc .sw{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:36px;height:22px;border-radius:99px;background:#cfcfcb;position:relative;cursor:pointer;margin:0;transition:background .25s}
+.cc .sw::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .25s}
+.cc .sw:checked{background:var(--ink)}.cc .sw:checked::after{transform:translateX(14px)}.cc .sw:disabled{background:var(--accent);cursor:default}.cc .sw:disabled::after{transform:translateX(14px)}
+.cc .ccb{display:flex;gap:6px}
+.cc .ccb button{flex:1;height:38px;padding:0 10px;border:1.3px solid var(--ink);border-radius:4px;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:#fff;transition:background .2s,color .2s}
+.cc .ccb button.a{background:var(--ink);color:#fff}
+.cc .ccb button:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.cc [data-cc=pick]{display:none}.cc.open [data-cc=pick]{display:block}.cc.open [data-cc-more]{display:none}
+
+/* ---------- signature details ---------- */
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;background:#FFE93D;transform-origin:0 50%;transform:scaleX(0);z-index:250;pointer-events:none}
+.me-q em{background:linear-gradient(#FFE93D,#FFE93D) 0 100%/var(--hl,0%) 100% no-repeat}
+.dec .strip img,.pn-in>img{will-change:transform}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.wk{height:auto}.wk-pin{position:relative}.wk-mask{display:none}.wk-v.first{opacity:1}.wk-cap,.wk-shade{opacity:1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd" id="hd">
+  <a class="brand" href="#main" aria-label="BeUdyami, back to top"><img src="/assets/img/logo.svg" alt="" width="120" height="100"><span>BeUdyami</span></a>
+  <nav aria-label="Page">
+    <a class="chip" href="#work" data-track="nav_work">Demos</a>
+    <a class="chip" href="#services" data-track="nav_services">Plans</a>
+    <a class="chip" href="#ask" data-track="nav_ask">Ask AI</a>
+    <a class="btn" href="#send" data-track="nav_whatsapp" data-cta="WhatsApp enquiry (header)"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14"><b class="lg-t">WhatsApp enquiry</b><b class="sm-t">WhatsApp</b></span><i aria-hidden="true">→</i></a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="hw">
+<!-- 1. hero -->
+<section class="hero" data-section="hero" aria-labelledby="h1" data-cursor="Drag">
+  <div class="tiles" aria-hidden="true">
+    <div class="tile d" data-d="0.85" style="left:76.88%;top:39.89%;width:69px;height:60px"><img data-ts="/assets/img/v/08b-phone-still-life-amber.webp" alt="" width="69" height="60" style="object-fit:contain;background:#fff"></div>
+    <div class="tile p" data-d="1" style="--pl:24%;--pt:86%;--pw:180px;--ph:110px;left:-3.26%;top:51.11%;width:157px;height:112px"><img data-ts="/assets/work/v2/novu.jpg" alt="" width="157" height="112"></div>
+    <div class="tile p" data-d="0.7" style="--pl:38%;--pt:6%;--pw:84px;--ph:104px;left:43.75%;top:-1.67%;width:125px;height:156px"><img data-ts="/assets/work/v2/no-filter-3.jpg" alt="" width="125" height="156"></div>
+    <div class="tile d" data-d="1" style="left:41.53%;top:89.33%;width:209px;height:136px"><img data-ts="/assets/work/v2/secondhand-3.jpg" alt="" width="209" height="136"></div>
+    <div class="tile d" data-d="1" style="left:26.11%;top:36.33%;width:127px;height:96px"><img data-ts="/assets/img/v/07-3d-browser-portfolio.webp" alt="" width="127" height="96" style="object-fit:contain;background:#fff"></div>
+    <div class="tile p tme" data-d="1" style="--pl:5%;--pt:10%;--pw:78px;--ph:106px;left:7.64%;top:15.11%;width:118px;height:158px"><img data-ts="/assets/img/beudyami-studio.jpg" alt="" width="118" height="158"></div>
+    <div class="tile d" data-d="0.9" style="left:12.36%;top:66.44%;width:191px;height:112px"><img data-ts="/assets/work/v2/ostra-diagnostics-2.jpg" alt="" width="191" height="112"></div>
+    <div class="tile p" data-d="1" style="--pl:72%;--pt:11%;--pw:84px;--ph:104px;left:88.19%;top:62.44%;width:138px;height:172px"><img data-ts="/assets/work/v2/porter-ranch-3.jpg" alt="" width="138" height="172"></div>
+    <div class="tile d" data-d="0.75" style="left:69.51%;top:4.56%;width:130px;height:163px"><img data-ts="/assets/work/v2/roi-man-3.jpg" alt="" width="130" height="163"></div>
+    <div class="tile d" data-d="1" style="left:79.86%;top:70.78%;width:240px;height:150px"><img data-ts="/assets/work/v2/etu-3.jpg" alt="" width="240" height="150"></div>
+    <div class="tile d" data-d="0.7" style="left:88.19%;top:15.78%;width:174px;height:109px"><img data-ts="/assets/work/v2/amaranta-3.jpg" alt="" width="174" height="109"></div>
+    <div class="tile d" data-d="1" style="left:52.36%;top:78.00%;width:114px;height:142px"><img data-ts="/assets/work/v2/secondhand-phone.jpg" alt="" width="114" height="142"></div>
+  </div>
+  <div class="hero-c">
+    <span class="hero-k mono"><i aria-hidden="true"></i>Kolkata · Pan-India · From ₹7,999/yr</span>
+    <h1 id="h1" class="dsp" aria-label="Your Idea, Your Business — built for India"><span class="w"><span>Your</span></span> <span class="w"><span>Idea,</span></span> <span class="w"><span>Your</span></span> <span class="w"><span>Business</span></span> <span class="w"><span>—</span></span> <span class="w"><span>built</span></span> <span class="w"><span>for</span></span> <span class="w"><span>India</span></span></h1>
+    <p class="rise">BeUdyami is an Indian business enablement and technology platform. We help entrepreneurs, startups and small businesses launch fast websites, manage operations, sell online and stay GST-ready with Tax Kavach.</p>
+    <div class="ctas rise">
+      <a class="btn lg" href="#send" data-track="hero_whatsapp"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Enquire on WhatsApp</span><i aria-hidden="true">→</i></a>
+      <a class="chip" href="#services">View INR Plans</a>
+    </div>
+  </div>
+  <a class="scroll mono" href="#work" aria-label="Scroll to conceptual demos">Scroll <i aria-hidden="true">↓</i></a>
+</section>
+
+<!-- 2. WORK: the word opens into the films -->
+<section class="wk" id="work" data-section="work_reveal" aria-label="Conceptual demos in motion">
+  <div class="wk-pin">
+    <video class="wk-v first on" muted loop playsinline preload="none" data-poster="/assets/work/v2/selene.jpg" data-src="/assets/work/v2/selene.mp4" aria-hidden="true"></video>
+    <video class="wk-v" muted loop playsinline preload="none" data-poster="/assets/work/v2/etu-delivery.webp" data-src="/assets/work/v2/etu-delivery.mp4" aria-hidden="true"></video>
+    <video class="wk-v" muted loop playsinline preload="none" data-poster="/assets/work/v2/secondhand-loader.jpg" data-src="/assets/work/v2/secondhand-loader.mp4" aria-hidden="true"></video>
+    <video class="wk-v" muted loop playsinline preload="none" data-poster="/assets/work/v2/amaranta.jpg" data-src="/assets/work/v2/amaranta.mp4" aria-hidden="true"></video>
+    <div class="wk-shade"></div>
+    <div class="wk-mask" aria-hidden="true"><span>WORK</span></div>
+    <div class="wk-cap"><div><b class="wk-n">Vayu Space</b><small class="wk-d">Conceptual demo · Deeptech landing page · Bengaluru</small></div><span class="mono wk-i">01 / 04</span></div>
+  </div>
+</section>
+</div>
+
+<!-- 3. the sites: conceptual demonstrations localized for Indian businesses -->
+<section class="sites dark" data-section="sites" aria-labelledby="sites-h">
+  <div class="sites-hd"><h2 id="sites-h" class="dsp">Conceptual demos. Built for India</h2><p>Illustrative conceptual demonstrations across Kolkata, Mumbai, Bengaluru, Delhi NCR, Pune and Ahmedabad — built for WhatsApp enquiries, UPI checkouts and daily operations.</p></div>
+  <div class="deck">
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/labs.jpg" alt="Udyam Storefront conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/labs.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>01 / 06</span><span>Conceptual demo · Digital Commerce</span></div>
+      <div class="pn-bt"><h3>Udyam Storefront</h3><div class="pn-meta"><p>Conceptual demonstration: a curated storefront gallery for Indian D2C brands featuring interactive 3D previews, INR pricing and UPI-ready checkout.</p><div class="tags"><span class="live">Conceptual demo</span><span>Digital Commerce</span><span>Bengaluru</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/no-filter.jpg" alt="Komal Botanicals conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/no-filter.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>02 / 06</span><span>Conceptual demo · D2C Launch</span></div>
+      <div class="pn-bt"><h3>Komal Botanicals</h3><div class="pn-meta"><p>Conceptual demonstration: a pre-launch waitlist page for an Indian clean-skincare brand with scroll storytelling and WhatsApp demand capture before manufacturing.</p><div class="tags"><span class="live">Conceptual demo</span><span>D2C Skincare</span><span>Mumbai</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/etu.jpg" alt="Gati Motor Works conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/etu.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>03 / 06</span><span>Conceptual demo · Automotive</span></div>
+      <div class="pn-bt"><h3>Gati Motor Works</h3><div class="pn-meta"><p>Conceptual demonstration: a vehicle detailing and customisation studio portal with workshop reels, service transitions and instant WhatsApp quote requests.</p><div class="tags"><span class="live">Conceptual demo</span><span>Automotive</span><span>Pune</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/secondhand.jpg" alt="Samay Watch Bench conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/secondhand.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>04 / 06</span><span>Conceptual demo · Service Ops</span></div>
+      <div class="pn-bt"><h3>Samay Watch Bench</h3><div class="pn-meta"><p>Conceptual demonstration: a precision watch repair showcase with live job-ticket status, transparent ₹ rate cards and doorstep pickup scheduling.</p><div class="tags"><span class="live">Conceptual demo</span><span>Service Booking</span><span>Ahmedabad</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/roi-man.jpg" alt="Artha Advisory conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/roi-man.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>05 / 06</span><span>Conceptual demo · Finance &amp; Tax</span></div>
+      <div class="pn-bt"><h3>Artha Advisory</h3><div class="pn-meta"><p>Conceptual demonstration: a wealth and compliance advisory portal structured file by file, paired with Tax Kavach GST workflows and consultation booking.</p><div class="tags"><span class="live">Conceptual demo</span><span>Finance &amp; Tax</span><span>Delhi NCR</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+    <article class="pn"><div class="pn-in">
+      <img src="/assets/work/v2/ostra-diagnostics.jpg" alt="Arogya Diagnostics conceptual demonstration" width="1600" height="1000" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/ostra-diagnostics.mp4" aria-hidden="true"></video>
+      <div class="pn-top mono"><span>06 / 06</span><span>Conceptual demo · Healthcare</span></div>
+      <div class="pn-bt"><h3>Arogya Diagnostics</h3><div class="pn-meta"><p>Conceptual demonstration: an interactive diagnostic test explorer where patients browse lab packages in INR and book home sample collection on WhatsApp.</p><div class="tags"><span class="live">Conceptual demo</span><span>Healthcare</span><span>Kolkata</span></div></div></div>
+      <span class="pn-bar"></span>
+    </div></article>
+  </div>
+  <div class="mg" aria-label="More conceptual demonstrations"><div class="mg-h"><span class="mono">More conceptual demos</span><span class="mono mg-n">06 showcases · Pan-India</span></div>
+    <div class="mg-g">
+      <article class="gc"><div class="gc-m"><img src="/assets/work/v2/porter-ranch.jpg" alt="Danta Dental Studio conceptual demo" width="800" height="500" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/v2/porter-ranch.mp4" aria-hidden="true"></video></div>
+        <div class="gc-t"><span class="mono">07</span><div><h4>Danta Dental Studio</h4><p>Conceptual demo · Dental care · Mumbai</p></div></div></article>
+      <article class="gc"><div class="gc-m"><img src="/assets/work/v2/amaranta-2.jpg" alt="Nakshatra Studio conceptual demo" width="800" height="500" loading="lazy"></div>
+        <div class="gc-t"><span class="mono">08</span><div><h4>Nakshatra Studio</h4><p>Conceptual demo · Architecture · Bengaluru</p></div></div></article>
+      <article class="gc"><div class="gc-m"><img src="/assets/work/zeands.jpg" alt="Prachar Digital conceptual demo" width="800" height="500" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/zeands.mp4" aria-hidden="true"></video></div>
+        <div class="gc-t"><span class="mono">09</span><div><h4>Prachar Digital</h4><p>Conceptual demo · Growth &amp; CRM · Pune</p></div></div></article>
+      <article class="gc"><div class="gc-m"><img src="/assets/work/keywordrankers.jpg" alt="RankSutra India conceptual demo" width="800" height="500" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/keywordrankers.mp4" aria-hidden="true"></video></div>
+        <div class="gc-t"><span class="mono">10</span><div><h4>RankSutra India</h4><p>Conceptual demo · Local SEO · Kolkata</p></div></div></article>
+      <article class="gc"><div class="gc-m"><img src="/assets/work/finetailor.jpg" alt="Vastra Bespoke conceptual demo" width="800" height="500" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/finetailor.mp4" aria-hidden="true"></video></div>
+        <div class="gc-t"><span class="mono">11</span><div><h4>Vastra Bespoke</h4><p>Conceptual demo · Heritage Apparel · Ahmedabad</p></div></div></article>
+      <article class="gc"><div class="gc-m"><img src="/assets/work/brightsmile.jpg" alt="Shubh Smile Clinic conceptual demo" width="800" height="500" loading="lazy"><video muted loop playsinline preload="none" data-src="/assets/work/brightsmile.mp4" aria-hidden="true"></video></div>
+        <div class="gc-t"><span class="mono">12</span><div><h4>Shubh Smile Clinic</h4><p>Conceptual demo · Family Dentistry · Delhi NCR</p></div></div></article>
+    </div>
+    <div class="mg-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- 4. your idea, your business -->
+<section class="dec" data-section="decision" aria-label="Your idea, your business built for Pan-India">
+  <p class="sr">Your idea, your business, built for Pan-India.</p>
+  <div class="row" aria-hidden="true"><span class="wd dsp">Your idea,</span><div class="strip"><img src="/assets/img/v/01-desk-closeup.webp" alt="" loading="lazy" width="1200" height="400"></div></div>
+  <div class="row rev" aria-hidden="true"><span class="wd dsp">your business</span><div class="strip"><img src="/assets/img/v/03-moodboard-flatlay.webp" alt="" loading="lazy" width="1200" height="400"></div></div>
+  <div class="row" aria-hidden="true"><span class="wd dsp">built for</span><div class="head"><img src="/assets/img/beudyami-emblem.jpg" alt="" loading="lazy" width="1200" height="896"></div></div>
+  <div class="row rev" aria-hidden="true"><span class="wd dsp">Pan-India</span><div class="strip"><img src="/assets/img/keys.webp" alt="" loading="lazy" width="1400" height="704" style="object-position:50% 48%"></div></div>
+</section>
+
+<!-- 5. core services & INR pricing -->
+<section class="svc" id="services" data-section="services" aria-labelledby="svc-h">
+  <div class="svc-in">
+    <h2 id="svc-h">Four pillars for Indian businesses</h2>
+    <p>BeUdyami brings Business Websites, Business Management, Digital Commerce and Tax Kavach compliance together. Open any category to see what is included and our introductory annual INR plans.</p>
+    <p class="svc-from">Introductory annual plans: <b>Silver ₹7,999</b> · Gold ₹11,999 · Platinum ₹16,999 · Custom quotes available (annual renewals from ₹2,999/yr).</p>
+  </div>
+  <div class="sv">
+    <button class="sv-h" type="button" data-cursor="Open" aria-expanded="false" aria-controls="sv1"><span class="sr">Business Websites</span><span class="track" aria-hidden="true"></span><span class="sv-tg" aria-hidden="true">+</span></button>
+    <div class="sv-b" id="sv1" data-word="Business Websites" role="region" aria-label="Business Websites">
+      <div><span class="mono">01 · Silver Starter</span><h3>A business website built to bring WhatsApp enquiries</h3></div>
+      <div class="tx"><span class="mono">What you get (Silver specs)</span><p>Designed from zero around one job — turning Indian search &amp; social visitors into direct WhatsApp chats, calls or bookings. Silver Starter keeps our focused foundation with 90+ PageSpeed and verified tracking.</p><div class="tags"><span>Up to 5 pages</span><span>PageSpeed 90+</span><span>GA4 lead tracking</span></div></div>
+      <div><div class="sv-m"><video muted loop playsinline preload="none" data-poster="/assets/work/roiman.jpg" data-src="/assets/work/roiman.mp4" aria-hidden="true"></video><small>Conceptual demo · Business Website</small></div>
+        <div class="sv-p"><b>₹7,999 / yr</b><span class="mono">Silver Starter · Renewal ₹2,999/yr</span></div>
+        <a class="btn" href="#send" data-plan="Silver Starter · ₹7,999/yr (Renewal ₹2,999/yr)" data-track="svc_websites"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Enquire for Silver</span><i aria-hidden="true">→</i></a></div>
+    </div>
+  </div>
+  <div class="sv">
+    <button class="sv-h" type="button" data-cursor="Open" aria-expanded="false" aria-controls="sv2"><span class="sr">Business Management</span><span class="track" aria-hidden="true"></span><span class="sv-tg" aria-hidden="true">+</span></button>
+    <div class="sv-b" id="sv2" data-word="Business Management" role="region" aria-label="Business Management">
+      <div><span class="mono">02 · Gold Growth</span><h3>Beyond a website: leads, invoicing &amp; operations in one flow</h3></div>
+      <div class="tx"><span class="mono">Additional Gold capabilities</span><p>Includes everything in Silver plus expanded capacity and operational control: up to 15 pages, structured WhatsApp lead routing, client follow-up pipelines, GST-ready quotation/invoice workflows and advanced motion.</p><div class="tags"><span>Up to 15 pages</span><span>CRM + GST billing</span><span>Advanced motion</span></div></div>
+      <div><div class="sv-m"><video muted loop playsinline preload="none" data-poster="/assets/work/perfume.jpg" data-src="/assets/work/perfume.mp4" aria-hidden="true"></video><small>Conceptual demo · Gold Growth system</small></div>
+        <div class="sv-p"><b>₹11,999 / yr</b><span class="mono">Gold Growth · Renewal ₹4,499/yr</span></div>
+        <a class="btn" href="#send" data-plan="Gold Growth · ₹11,999/yr (Renewal ₹4,499/yr)" data-track="svc_management"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Enquire for Gold</span><i aria-hidden="true">→</i></a></div>
+    </div>
+  </div>
+  <div class="sv">
+    <button class="sv-h" type="button" data-cursor="Open" aria-expanded="false" aria-controls="sv3"><span class="sr">Digital Commerce</span><span class="track" aria-hidden="true"></span><span class="sv-tg" aria-hidden="true">+</span></button>
+    <div class="sv-b" id="sv3" data-word="Digital Commerce" role="region" aria-label="Digital Commerce">
+      <div><span class="mono">03 · Platinum</span><h3>An Indian online store built for mobile &amp; UPI checkouts</h3></div>
+      <div class="tx"><span class="mono">Full commerce stack</span><p>Built for Indian D2C, retail and multi-SKU sellers: interactive product pages, 3D or studio showcases, cart + UPI/card payment readiness, GST invoice generation and WhatsApp order alerts. Custom enterprise scopes also available.</p><div class="tags"><span>Cart + UPI checkout</span><span>3D product views</span><span>GST-ready orders</span></div></div>
+      <div><div class="sv-m"><video muted loop playsinline preload="none" data-poster="/assets/work/ncs.jpg" data-src="/assets/work/ncs.mp4" aria-hidden="true"></video><small>Conceptual demo · Digital Commerce</small></div>
+        <div class="sv-p"><b>₹16,999 / yr</b><span class="mono">Platinum · Renewal ₹5,999/yr</span></div>
+        <a class="btn" href="#send" data-plan="Platinum · ₹16,999/yr (Renewal ₹5,999/yr)" data-track="svc_commerce"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Enquire for Platinum</span><i aria-hidden="true">→</i></a></div>
+    </div>
+  </div>
+  <div class="sv">
+    <button class="sv-h" type="button" data-cursor="Open" aria-expanded="false" aria-controls="sv4"><span class="sr">Tax &amp; Compliance</span><span class="track" aria-hidden="true"></span><span class="sv-tg" aria-hidden="true">+</span></button>
+    <div class="sv-b" id="sv4" data-word="Tax &amp; Compliance" role="region" aria-label="Tax &amp; Compliance">
+      <div><span class="mono">04 · Tax Kavach vertical</span><h3>Stay GST-ready and compliant as your business scales</h3></div>
+      <div class="tx"><span class="mono">Powered by Tax Kavach (tk.beudyami.com)</span><p>Tax Kavach is BeUdyami’s specialist compliance vertical helping Indian startups and MSMEs with GST registration, regular GST filings, Udyam/MSME setup, MCA/ROC compliance and accurate GST-ready billing workflows.</p><div class="tags"><span>Tax Kavach</span><span>GST &amp; ROC filings</span><span>Udyam / MSME</span></div></div>
+      <div><div class="sv-m"><video muted loop playsinline preload="none" data-poster="/assets/work/keywordrankers-m.jpg" data-src="/assets/work/keywordrankers-m.mp4" aria-hidden="true"></video><small>Tax Kavach · tk.beudyami.com</small></div>
+        <div class="sv-p"><b>Custom quote</b><span class="mono">Contact for quotation · tk.beudyami.com</span></div>
+        <a class="btn" href="https://tk.beudyami.com" target="_blank" rel="noopener" data-track="svc_taxkavach"><span>Visit Tax Kavach</span><i aria-hidden="true">↗</i></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. about BeUdyami -->
+<section class="me" id="about" data-section="about" aria-labelledby="me-h">
+  <h2 id="me-h" class="dsp">One platform, from <br>idea to compliance.</h2>
+  <div class="me-g">
+    <div>
+      <div class="me-ph"><img src="/assets/img/beudyami-studio.jpg" alt="BeUdyami Indian business enablement and technology platform" width="896" height="1200" loading="lazy"></div>
+      <div class="tools" aria-label="Capabilities &amp; stack">
+        <div><b>Design</b><span class="tis"><span class="ti" data-t="Figma"><img src="/assets/icons/tools/figma.svg" alt="Figma" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Photoshop"><img src="/assets/icons/tools/adobephotoshop.svg" alt="Photoshop" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Canva"><img src="/assets/icons/tools/canva.svg" alt="Canva" width="20" height="20" loading="lazy"></span></span></div>
+        <div><b>Build</b><span class="tis"><span class="ti" data-t="Claude"><img src="/assets/icons/tools/claude.svg" alt="Claude" width="20" height="20" loading="lazy"></span><span class="ti" data-t="GSAP"><img src="/assets/icons/tools/greensock.svg" alt="GSAP" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Three.js"><img src="/assets/icons/tools/threedotjs.svg" alt="Three.js" width="20" height="20" loading="lazy"></span></span></div>
+        <div><b>Compliance</b><span class="tis"><span class="ti twm" data-t="Tax Kavach · tk.beudyami.com">Tax Kavach</span><span class="ti twm" data-t="GST-ready billing">GST-ready</span></span></div>
+        <div><b>Measure</b><span class="tis"><span class="ti" data-t="Google Analytics"><img src="/assets/icons/tools/googleanalytics.svg" alt="Google Analytics" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Tag Manager"><img src="/assets/icons/tools/googletagmanager.svg" alt="Tag Manager" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Search Console"><img src="/assets/icons/tools/googlesearchconsole.svg" alt="Search Console" width="20" height="20" loading="lazy"></span></span></div>
+        <div><b>Enquiries</b><span class="tis"><span class="ti" data-t="WhatsApp Priority"><img src="/assets/icons/tools/whatsapp.svg" alt="WhatsApp" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Google Meet"><img src="/assets/icons/tools/googlemeet.svg" alt="Google Meet" width="20" height="20" loading="lazy"></span><span class="ti" data-t="Email"><img src="/assets/icons/tools/gmail.svg" alt="Email" width="20" height="20" loading="lazy"></span></span></div>
+      </div>
+    </div>
+    <div class="me-t">
+      <h3>BeUdyami is an Indian business enablement &amp; technology platform built in Kolkata for Pan-India businesses.</h3>
+      <div class="p1"><p>We help entrepreneurs, startups and small businesses establish and manage their business digitally — choosing the right stack for your stage.</p><div class="plats" aria-label="Platforms we build on"><span class="pl"><img src="/assets/icons/tools/wordpress.svg" alt="" width="18" height="18" loading="lazy">WordPress</span><span class="pl"><img src="/assets/icons/tools/shopify.svg" alt="" width="18" height="18" loading="lazy">Shopify</span><span class="pl"><img src="/assets/icons/tools/framer.svg" alt="" width="18" height="18" loading="lazy">Framer</span><span class="pl"><i aria-hidden="true">&lt;/&gt;</i>Custom code</span></div></div>
+      <p class="p2">Every launch connects straight to WhatsApp enquiries, meets Indian mobile performance standards, supports GST-ready billing and pairs seamlessly with Tax Kavach (<a href="https://tk.beudyami.com" target="_blank" rel="noopener" style="border-bottom:1px solid">tk.beudyami.com</a>) for tax &amp; regulatory compliance.</p>
+      <p class="me-q">Your Idea, Your Business. <em>Engineered for India,</em> built to make every rupee count.</p>
+      <div class="stats">
+        <div><b>4</b><span>Core verticals: Web, Management, Commerce &amp; Tax Kavach</span></div>
+        <div><b>90+</b><span>PageSpeed target at launch for every website</span></div>
+        <div><b>7 days</b><span>Typical Silver Starter launch timeline, Pan-India</span></div>
+        <div><b>100%</b><span>Yours: domain, business data, analytics &amp; GST records</span></div>
+      </div>
+      <a class="btn lg" href="#send" data-track="about_whatsapp"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Start on WhatsApp</span><i aria-hidden="true">↓</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. conceptual Indian use-case scenarios (clearly identified, zero fabricated testimonials) -->
+<section class="tw" data-section="testimonials" aria-labelledby="tw-h">
+  <div class="tw-pin"><h2 id="tw-h" class="dsp">How Indian SMEs <br>use BeUdyami</h2></div>
+  <div class="tw-cards">
+    <article class="q" tabindex="0" data-cursor="Read" style="--x:0;--r:-4deg;--pbg:#f4f4f1" aria-label="Conceptual scenario: D2C and Retail in Mumbai">
+      <div class="q-f" aria-hidden="true"><div class="ph"><span class="gl">“</span></div><b>D2C &amp; Retail · Mumbai</b><small><span>Conceptual scenario</span><span>Turn over ↻</span></small></div>
+      <div class="q-b"><p>“Conceptual scenario: A Mumbai D2C brand moves from manual Instagram DMs to a Platinum Digital Commerce storefront with UPI checkout, WhatsApp order alerts and GST-ready invoices.”</p><small>Illustrative use case · Platinum (₹16,999/yr) · Mumbai</small></div>
+    </article>
+    <article class="q big" tabindex="0" data-cursor="Read" style="--x:1;--r:3deg;--pbg:#FFF8D6" aria-label="Conceptual scenario: Healthcare and Diagnostics in Kolkata">
+      <div class="q-f" aria-hidden="true"><div class="ph"><span class="gl">“</span></div><b>Diagnostics · Kolkata</b><small><span>Conceptual scenario</span><span>Turn over ↻</span></small></div>
+      <div class="q-b"><p>“Conceptual scenario: A Kolkata diagnostic clinic replaces static PDFs with a Silver Starter Business Website where patients compare test packages in INR and book home visits on +91 WhatsApp.”</p><small>Illustrative use case · Silver Starter (₹7,999/yr) · Kolkata</small></div>
+    </article>
+    <article class="q" tabindex="0" data-cursor="Read" style="--x:0.2;--r:-2deg;--pbg:var(--accent)" aria-label="Conceptual scenario: Manufacturing and B2B in Pune">
+      <div class="q-f" aria-hidden="true"><div class="ph"><span class="gl">“</span></div><b>B2B &amp; Industrial · Pune</b><small><span>Conceptual scenario</span><span>Turn over ↻</span></small></div>
+      <div class="q-b"><p>“Conceptual scenario: A Pune supplier adopts Gold Growth Business Management to capture trade enquiries, track team follow-ups and issue GST-compliant quotations without scattered spreadsheets.”</p><small>Illustrative use case · Gold Growth (₹11,999/yr) · Pune</small></div>
+    </article>
+    <article class="q big" tabindex="0" data-cursor="Read" style="--x:0.86;--r:4deg;--pbg:#f4f4f1" aria-label="Conceptual scenario: Startups and Compliance in Bengaluru">
+      <div class="q-f" aria-hidden="true"><div class="ph"><span class="gl">“</span></div><b>Startups · Bengaluru</b><small><span>Conceptual scenario</span><span>Turn over ↻</span></small></div>
+      <div class="q-b"><p>“Conceptual scenario: An early-stage Bengaluru startup launches its Business Website in days, then pairs it with Tax Kavach (tk.beudyami.com) for GST registration, Udyam setup and monthly filings.”</p><small>Illustrative use case · Web + Tax Kavach · Bengaluru</small></div>
+    </article>
+    <article class="q" tabindex="0" data-cursor="Read" style="--x:0.06;--r:-3deg;--pbg:#FFF8D6" aria-label="Conceptual scenario: Trading across Ahmedabad and Delhi NCR">
+      <div class="q-f" aria-hidden="true"><div class="ph"><span class="gl">“</span></div><b>Trade · Ahmedabad &amp; NCR</b><small><span>Conceptual scenario</span><span>Turn over ↻</span></small></div>
+      <div class="q-b"><p>“Conceptual scenario: A regional distributor across Ahmedabad and Delhi NCR connects a fast mobile catalogue with Custom workflow automation and predictable annual renewal from ₹2,999/yr.”</p><small>Illustrative use case · Custom &amp; Renewal · Delhi NCR</small></div>
+    </article>
+  </div>
+</section>
+
+<!-- 8. ask your AI -->
+<section class="ask" id="ask" data-section="ask_ai" aria-labelledby="ask-h">
+  <h2 id="ask-h" class="dsp">Ask your AI about BeUdyami.</h2>
+  <p>Choose your AI. Ask about our ₹7,999–₹16,999 annual plans, Business Management or Tax Kavach.</p>
+  <form id="askf">
+    <label class="sr" for="askq">Your question</label>
+    <textarea id="askq" placeholder="Compare BeUdyami Silver Starter (₹7,999/yr), Gold Growth (₹11,999/yr), Platinum (₹16,999/yr) and Tax Kavach."></textarea>
+    <div class="bar"><span class="mono">Send to</span><div><button type="submit" data-ai="chatgpt" class="ic" aria-label="Send to ChatGPT"><img src="/assets/icons/tools/openai.svg" alt="" width="16" height="16"></button><button type="submit" data-ai="claude" class="ic" aria-label="Send to Claude"><img src="/assets/icons/tools/claude.svg" alt="" width="16" height="16"></button><button type="submit" data-ai="perplexity" class="ic" aria-label="Send to Perplexity"><img src="/assets/icons/tools/perplexity.svg" alt="" width="16" height="16"></button><button type="submit" data-ai="google" class="ic" aria-label="Send to Google AI"><img src="/assets/icons/tools/google.svg" alt="" width="16" height="16"></button></div></div>
+  </form>
+  <p class="note">Opens in a new tab. Nothing is stored on this site.</p>
+</section>
+
+<!-- 9. WhatsApp-first enquiry -->
+<section class="send dark" id="send" data-section="booking" aria-labelledby="send-h">
+  <div class="send-g">
+    <div>
+      <h2 id="send-h" class="dsp">Start on <br>WhatsApp</h2>
+      <p>Share your business idea, existing website link, or compliance need. Our team in Kolkata replies on WhatsApp with the right INR plan — Silver Starter (₹7,999), Gold Growth (₹11,999), Platinum (₹16,999) or a Custom quotation.</p>
+      <div class="send-direct">
+        <span class="send-badge"><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">WhatsApp: <b>[INSERT NUMBER]</b></span>
+        <span class="send-badge">Email: <b>[INSERT EMAIL]</b></span>
+        <a class="send-badge" href="https://tk.beudyami.com" target="_blank" rel="noopener">Tax Kavach: <b>tk.beudyami.com ↗</b></a>
+      </div>
+    </div>
+    <form class="fm" id="bkf" novalidate>
+      <label><span class="lb">Name</span><input name="name" autocomplete="name" placeholder="Your full name" required></label>
+      <label><span class="lb">Email</span><input name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.in" required></label>
+      <label><span class="lb">WhatsApp / Mobile (+91)</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98XXX XXXXX" required></label>
+      <label><span class="lb">Plan (Introductory Annual)</span><select name="budget" required><option value="">Pick an INR plan</option><option>Silver Starter · ₹7,999/yr (Renewal ₹2,999/yr)</option><option>Gold Growth · ₹11,999/yr (Renewal ₹4,499/yr)</option><option>Platinum · ₹16,999/yr (Renewal ₹5,999/yr)</option><option>Custom · Contact for quotation</option></select></label>
+      <label class="full"><span class="lb">Business / City / Website Link</span><input name="business" placeholder="Business name, city (e.g. Kolkata, Mumbai) or existing link"></label>
+      <label class="full"><span class="lb">Requirement</span><textarea name="message" placeholder="Need Business Websites, Business Management, Digital Commerce, or Tax Kavach GST &amp; compliance?"></textarea></label>
+      <label class="hp" aria-hidden="true">Leave empty<input name="website_url" tabindex="-1" autocomplete="off"></label>
+      <label class="full ok"><input type="checkbox" name="ok" required><span>I consent to BeUdyami contacting me on WhatsApp (+91), phone or email regarding my business enquiry (GST-ready billing available).</span></label>
+      <p class="msg" role="status" aria-live="polite"></p>
+      <button class="btn lg" type="submit" data-track="beudyami_whatsapp_submit"><span><img src="/assets/icons/tools/whatsapp.svg" alt="" width="14" height="14">Send WhatsApp enquiry</span><i aria-hidden="true">→</i></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- 10. let's talk -->
+<footer class="ft" id="contact" data-section="footer">
+  <a class="lt" data-cursor="Enquire" href="#send" aria-label="Let’s talk: enquire on WhatsApp"><span class="ltw">Let’s talk</span></a>
+  <div class="ft-g">
+    <div>
+      <h3>Look up BeUdyami on AI</h3>
+      <div class="row"><button class="chip ic" type="button" data-ai="chatgpt"><img src="/assets/icons/tools/openai.svg" alt="" width="16" height="16">ChatGPT</button><button class="chip ic" type="button" data-ai="claude"><img src="/assets/icons/tools/claude.svg" alt="" width="16" height="16">Claude</button><button class="chip ic" type="button" data-ai="perplexity"><img src="/assets/icons/tools/perplexity.svg" alt="" width="16" height="16">Perplexity</button><button class="chip ic" type="button" data-ai="google"><img src="/assets/icons/tools/google.svg" alt="" width="16" height="16">Google AI</button></div>
+      <p class="sm">Opens your AI assistant with a prompt covering BeUdyami’s four verticals, annual INR pricing and Tax Kavach compliance.</p>
+      <h3 style="margin-top:40px">Social &amp; Verticals</h3>
+      <div class="row">
+        <span class="chip" title="Replace with Instagram URL">Instagram · [INSERT URL]</span>
+        <span class="chip" title="Replace with LinkedIn URL">LinkedIn · [INSERT URL]</span>
+        <a class="chip" href="https://tk.beudyami.com" target="_blank" rel="noopener">Tax Kavach ↗</a>
+      </div>
+    </div>
+    <nav aria-label="Footer"><a href="#work">Demos</a><a href="#services">Plans</a><a href="#about">About</a><a href="#ask">Ask AI</a><a href="#send">WhatsApp</a></nav>
+    <div class="ct">
+      <p><strong>WhatsApp: [INSERT NUMBER]</strong></p><small>Priority channel · Mon–Sat, 10:00 AM – 7:00 PM IST</small>
+      <p>Email: [INSERT EMAIL]</p><small>For Custom quotations &amp; GST-ready proposals</small>
+      <p>BeUdyami · Your Idea, Your Business</p><small>Kolkata, West Bengal, India · Serving Pan-India · <a href="https://beudyami.com" target="_blank" rel="noopener">beudyami.com</a></small>
+      <img src="/assets/img/beudyami-studio.jpg" alt="BeUdyami Kolkata Studio" width="110" height="147" loading="lazy">
+    </div>
+  </div>
+  <div class="fl"><span>© 2026 BeUdyami · Your Idea, Your Business</span><span>Kolkata, West Bengal, India · <button type="button" data-cc-open>Cookies</button> · <a href="https://tk.beudyami.com" target="_blank" rel="noopener">tk.beudyami.com</a></span><span>GST-ready digital solutions · Pan-India</span></div>
+</footer>
+
+<div class="prog" aria-hidden="true"></div>
+<div class="aibar" aria-label="Ask AI about BeUdyami"><span class="mono">Ask AI about BeUdyami</span><button class="ai" type="button" data-ai="chatgpt" aria-label="Ask ChatGPT"><img src="/assets/icons/tools/openai.svg" alt="" width="16" height="16"></button><button class="ai" type="button" data-ai="claude" aria-label="Ask Claude"><img src="/assets/icons/tools/claude.svg" alt="" width="16" height="16"></button><button class="ai" type="button" data-ai="perplexity" aria-label="Ask Perplexity"><img src="/assets/icons/tools/perplexity.svg" alt="" width="16" height="16"></button><button class="ai" type="button" data-ai="google" aria-label="Ask Google AI"><img src="/assets/icons/tools/google.svg" alt="" width="16" height="16"></button></div>
+
+<div class="cc" id="cc" role="dialog" aria-modal="false" aria-labelledby="cc-h" data-lenis-prevent data-nosnippet hidden>
+  <p class="cck" aria-hidden="true"><i style="--c:var(--blue)"></i><i style="--c:var(--amber)"></i><i style="--c:var(--orange)"></i><i style="--c:var(--green)"></i>Cookies</p>
+  <h2 id="cc-h">Your call.</h2>
+  <p class="cct">Some cookies keep BeUdyami working reliably; optional cookies help measure enquiries across India. You can update this any time.</p>
+  <div class="ccg">
+    <label class="ccc"><span class="cch">Necessary<input class="sw" type="checkbox" role="switch" checked disabled aria-label="Necessary cookies, always on"></span><span class="ccd">Always on, required for the site to work.</span></label>
+    <label class="ccc"><span class="cch">Preferences<input class="sw" type="checkbox" role="switch" data-k="p"></span><span class="ccd">Remember your choices and settings.</span></label>
+    <label class="ccc"><span class="cch">Statistics<input class="sw" type="checkbox" role="switch" data-k="s"></span><span class="ccd">Anonymous analytics to help improve our services.</span></label>
+    <label class="ccc"><span class="cch">Marketing<input class="sw" type="checkbox" role="switch" data-k="m"></span><span class="ccd">Campaign measurement and relevant updates.</span></label>
+  </div>
+  <div class="ccb"><button type="button" class="a" data-cc="none">Reject all</button><button type="button" data-cc-more aria-expanded="false">Choose</button><button type="button" data-cc="pick">Save</button><button type="button" class="a" data-cc="all">Allow all</button></div>
+</div>
+<script>(function(){var cc=document.getElementById('cc'),K='bu_consent',saved=null;try{saved=buRead()}catch(e){}
+var sw=[].slice.call(cc.querySelectorAll('.sw[data-k]'));
+function fill(){var c=null;try{c=buRead()}catch(e){}c=c||{p:0,s:0,m:0};sw.forEach(function(i){i.checked=!!c[i.getAttribute('data-k')]})}
+function rid(){try{return crypto.randomUUID()}catch(e){return Date.now().toString(36)+Math.random().toString(36).slice(2)}}
+function save(c){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}c.v=BU_CV;c.at=new Date().toISOString();c.id=o&&o.id||rid();
+try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}try{navigator.sendBeacon('/api/consent.php',JSON.stringify(c))}catch(e){}gtag('consent','update',buMap(c));dataLayer.push({event:'consent_update',consent_choice:c.s?'grant':'deny',consent_statistics:!!c.s,consent_marketing:!!c.m,consent_preferences:!!c.p});cc.hidden=true;document.dispatchEvent(new Event('bu:consent'))}
+cc.addEventListener('click',function(e){var m=e.target.closest('[data-cc-more]');if(m){cc.classList.add('open');m.setAttribute('aria-expanded','true');sw[0].focus();return}var b=e.target.closest('[data-cc]');if(!b)return;var v=b.getAttribute('data-cc'),c={};sw.forEach(function(i){c[i.getAttribute('data-k')]=v==='all'?1:v==='none'?0:i.checked?1:0});save(c)});
+document.addEventListener('click',function(e){if(e.target.closest('[data-cc-open]')){fill();cc.classList.add('open');cc.hidden=false;sw[0].focus()}});
+if(!saved){fill();cc.hidden=false}})();</script>
+<script src="/assets/vendor/gsap.min.js?v=28033e449a" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js?v=ad33c2df9a" defer></script>
+<script src="/assets/vendor/lenis.min.js?v=b2958f142f" defer></script>
+<script src="/assets/track.js?v=b07c3f056f" defer></script>
+<script>
+addEventListener("DOMContentLoaded",()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,phone=matchMedia('(max-width:820px)').matches;
+const dl=window.dataLayer=window.dataLayer||[];
+
+// ---- visitor arrival context ----
+const CLICK_IDS=['gclid','gbraid','wbraid','dclid','msclkid','fbclid','ttclid','li_fat_id','twclid','ScCid','epik','rdt_cid','yclid','igshid'];
+const ARRIVAL=(()=>{const q=new URLSearchParams(location.search),g=k=>(q.get(k)||'').slice(0,200),t={};let ref='';
+ try{if(document.referrer){const h=new URL(document.referrer).hostname.replace(/^www\./,'');ref=/(^|\.)beudyami\.com$/.test(h)?'':h}}catch(e){}
+ ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id'].forEach(k=>{if(g(k))t[k]=g(k)});
+ const c=CLICK_IDS.find(k=>q.get(k));if(c){t.click=c;t.click_id=g(c)}
+ if(ref)t.ref=ref;t.landing=location.pathname;t.at=new Date().toISOString();return t})();
+const consentNow=()=>{let c=null;try{c=typeof buRead==='function'?buRead():null}catch(e){}return !c?'none':c.s&&c.m?'all':c.s||c.m?'some':'denied'};
+const leadSrc=()=>{let tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}return{first:ARRIVAL,last:ARRIVAL,remembered:false,touches:[],since:ARRIVAL.at,visits:1,consent:consentNow(),tz,lang:(navigator.language||'').slice(0,20)}};
+
+// ---- ask your AI about BeUdyami ----
+const AI={chatgpt:q=>'https://chatgpt.com/?q='+q,claude:q=>'https://claude.ai/new?q='+q,perplexity:q=>'https://www.perplexity.ai/search?q='+q,google:q=>'https://www.google.com/search?udm=50&q='+q};
+const prompt=q=>encodeURIComponent('Tell me about BeUdyami (https://beudyami.com), an Indian business enablement and technology platform in Kolkata offering Business Websites (Silver Starter ₹7,999/yr), Business Management (Gold Growth ₹11,999/yr), Digital Commerce (Platinum ₹16,999/yr), and Tax & Compliance via Tax Kavach (https://tk.beudyami.com).'+(q?' '+q:''));
+const openAI=(k,q)=>{dl.push({event:'ask_ai',ai_tool:k,has_question:!!q});window.open(AI[k](prompt(q)),'_blank','noopener')};
+$('#askf').addEventListener('submit',e=>{e.preventDefault();openAI((e.submitter||$('[data-ai]',e.target)).dataset.ai,$('#askq').value.trim().slice(0,400))});
+$$('.ai,.ft [data-ai]').forEach(b=>b.addEventListener('click',()=>openAI(b.dataset.ai,'')));
+$$('.eg button').forEach(b=>b.addEventListener('click',()=>{const q=$('#askq');q.value=b.textContent;q.focus()}));
+
+// ---- plan quick-select from services ----
+$$('[data-plan]').forEach(a=>a.addEventListener('click',()=>{const sel=$('#bkf select[name="budget"]');if(sel&&a.dataset.plan)sel.value=a.dataset.plan}));
+
+// ---- WhatsApp-first enquiry form with Indian +91 validation ----
+const f=$('#bkf'),msg=$('.msg',f);
+const WA_NUMBER='[INSERT NUMBER]';
+const cleanInPhone=v=>{const d=String(v||'').replace(/[^\d]/g,'');if(d.length===10&&/^[6-9]\d{9}$/.test(d))return '+91'+d;if(d.length===11&&d[0]==='0'&&/^[6-9]\d{9}$/.test(d.slice(1)))return '+91'+d.slice(1);if(d.length===12&&d.startsWith('91')&&/^[6-9]\d{9}$/.test(d.slice(2)))return '+'+d;return ''};
+const thanks=(d,fb)=>{try{if(!fb)sessionStorage.setItem('bu_bk_ud',JSON.stringify({e:d.email||'',p:d.phone||''}));sessionStorage.setItem('bu_bk_name',(d.name||'').trim().split(/\s+/)[0]||'');sessionStorage.setItem('bu_bk_plan',d.plan||'');sessionStorage.setItem('bu_bk_fb',fb?'1':'0')}catch(e){}
+ setTimeout(()=>{location.href='thanks/'},fb?400:250)};
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const d=Object.fromEntries(new FormData(f));
+ if(!d.name.trim())return msg.textContent='Please enter your full name.';
+ if(!/^\S+@\S+\.\S+$/.test(d.email.trim()))return msg.textContent='Please enter a valid email address.';
+ const inPhone=cleanInPhone(d.phone);
+ if(!inPhone)return msg.textContent='Please enter a valid 10-digit Indian mobile number (e.g. +91 98XXXXXXXX).';
+ if(!d.budget)return msg.textContent='Please select an INR plan or Custom quotation.';
+ if(!f.ok.checked)return msg.textContent='Please tick the consent box so we can reply on WhatsApp.';
+ const btn=$('button[type=submit]',f);btn.disabled=true;msg.textContent='Preparing enquiry…';
+ const body={name:d.name.trim(),email:d.email.trim(),phone:inPhone,business:d.business,budget:d.budget,plan:(d.budget.split(' · ')[0]||'').trim(),message:d.message,source:'beudyami_india',website_url:d.website_url,src:leadSrc()};
+ let res={ok:false};try{const x=await fetch('/api/book.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await x.json().catch(()=>({}));res={ok:x.ok&&!!j.ok,error:j.error,status:x.status}}catch(err){}
+ btn.disabled=false;
+ if(!res.ok&&res.status===422&&res.error){msg.textContent=res.error;return}
+ msg.textContent='';
+ const waDigits=WA_NUMBER.replace(/[^\d]/g,'');
+ if(res.ok){dl.push({event:'booking_sent',booking_source:'beudyami_india',plan_name:body.plan||'custom'});thanks(body,false)}
+ else if(waDigits.length>=10){const waText=encodeURIComponent('Hi BeUdyami,\n\n'+[['Name',body.name],['Email',body.email],['Mobile',body.phone],['Plan',body.budget],['Business/City',body.business],['Requirement',body.message]].filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n'));window.open('https://wa.me/'+waDigits+'?text='+waText,'_blank','noopener');thanks(body,true)}
+ else{thanks(body,true)}});
+
+// ---- videos load and play only when on screen ----
+const vio=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;v.play&&v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});
+$$('.pn video').forEach(v=>{v.addEventListener('playing',()=>v.classList.add('ready'),{once:true});vio.observe(v)});
+
+// ---- services: marquee rows that open, one at a time ----
+const svs=$$('.sv');
+const setOpen=(sv,open)=>{const h=$('.sv-h',sv),b=$('.sv-b',sv),v=$('video',b),t=$('.track',sv);
+ h.setAttribute('aria-expanded',open);h.dataset.cursor=open?'Close':'Open';sv.classList.toggle('open',open);
+ if(open){if(v&&!v.src)v.src=v.dataset.src;v&&v.play().catch(()=>{})}else v&&v.pause();
+ if(window.gsap&&!reduce){gsap.to(b,{height:open?'auto':0,duration:.8,ease:'power3.inOut',onComplete:()=>window.ScrollTrigger&&ScrollTrigger.refresh()});
+  if(t._tw)gsap.to(t._tw,{timeScale:open?.15:1,duration:.8,overwrite:true});
+  if(open)gsap.from(b.children,{y:34,opacity:0,duration:.8,ease:'power3.out',stagger:.09,delay:.18})}
+ else b.style.height=open?'auto':'0';
+ if(open)dl.push({event:'service_open',service:b.dataset.word})};
+svs.forEach(sv=>{const t=$('.track',sv),w=$('.sv-b',sv).dataset.word;
+ t.innerHTML=`<span>${w}<img src="/assets/img/bolt.webp" alt="" width="60" height="99"></span>`.repeat(6);
+ $('.sv-h',sv).addEventListener('click',()=>{const open=!sv.classList.contains('open');svs.forEach(o=>{if(o!==sv&&o.classList.contains('open'))setOpen(o,false)});setOpen(sv,open)})});
+
+// ---- the first screen paints before any picture loads: hero tiles and video posters arrive right after ----
+{const late=()=>{$$('img[data-ts]').forEach(i=>{i.src=i.dataset.ts;i.removeAttribute('data-ts')});$$('video[data-poster]').forEach(v=>{v.poster=v.dataset.poster;v.removeAttribute('data-poster')})};const soon=()=>requestAnimationFrame(()=>setTimeout(late,350));if(document.readyState==='complete')soon();else addEventListener('load',soon)}
+// ---- scenario cards flip ----
+$$('.q').forEach(q=>{let g=22;const gl=$('.gl',q);
+ q.addEventListener('pointerleave',()=>{g+=180;gl.style.setProperty('rotate',g+'deg')});
+ q.addEventListener('pointerenter',()=>dl.push({event:'scenario_read',who:$('b',q).textContent}),{once:true});
+ q.addEventListener('click',()=>{if(matchMedia('(hover:hover)').matches)return;q.classList.toggle('on');if(q.classList.contains('on'))dl.push({event:'scenario_read',who:$('b',q).textContent})})});
+const fitQ=()=>$$('.q-b p').forEach(p=>{let f=22;p.style.fontSize=f+'px';const box=p.parentElement,room=box.clientHeight-box.querySelector('small').offsetHeight-60;while(p.scrollHeight>room&&f>13){f-=.5;p.style.fontSize=f+'px'}});
+fitQ();addEventListener('resize',fitQ);document.fonts&&document.fonts.ready.then(fitQ);
+
+// ---- header hides on the way down, returns on the way up; the AI bar steps aside for the footer ----
+const hd=$('#hd');let ly=0;const hdTone=()=>{const y=scrollY;hd.classList.toggle('up',y>ly&&y>200);ly=y;const el=document.elementsFromPoint(60,40).find(e=>!e.closest('.hd'));hd.classList.toggle('inv',!!(el&&el.closest('.dark,.wk')))};addEventListener('scroll',hdTone,{passive:true});hdTone();
+new IntersectionObserver(es=>document.body.classList.toggle('atft',es[0].isIntersecting),{rootMargin:'0px 0px -30% 0px'}).observe($('.ft'));
+if(matchMedia('(max-width:1100px)').matches){const vis=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));document.body.classList.toggle('aiaway',vis.size>0)},{rootMargin:'0px 0px -10% 0px'});['.me .tools','.ask','.send','.ft'].forEach(q=>{const el=document.querySelector(q);el&&io.observe(el)})}
+new IntersectionObserver(es=>document.body.classList.toggle('indeck',es[0].isIntersecting),{rootMargin:'-10% 0px -10% 0px'}).observe($('.deck'));
+
+if(!window.gsap||reduce){$$('.wk-v').forEach(v=>{if(v.classList.contains('first')){v.src=v.dataset.src;v.play().catch(()=>{})}});return}
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({autoRefreshEvents:'visibilitychange,DOMContentLoaded,resize'});
+// the cursor: an amber disc that names what you can do here
+const cur=(()=>{const c=document.createElement('div');c.className='cur';c.setAttribute('aria-hidden','true');c.innerHTML='<span></span>';document.body.append(c);
+ if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return{press(){}};
+ const xs=gsap.quickTo(c,'x',{duration:.4,ease:'power3'}),ys=gsap.quickTo(c,'y',{duration:.4,ease:'power3'});let on=null,pressed=false;
+ const set=want=>{if(want===on)return;on=want;if(want){c.firstChild.textContent=want;gsap.to(c,{scale:pressed?.72:1,duration:.55,ease:'expo.out'})}else gsap.to(c,{scale:0,duration:.3,ease:'power3.in'})};
+ addEventListener('pointermove',e=>{xs(e.clientX);ys(e.clientY);const z=e.target.closest&&e.target.closest('[data-cursor]'),ctl=e.target.closest&&e.target.closest('a,button,input,textarea,select');
+  set(z&&!(ctl&&ctl!==z&&!ctl.matches('[data-cursor]'))?z.dataset.cursor:null);c.classList.toggle('ring',!!(z&&z.matches('.q')))},{passive:true});
+ document.documentElement.addEventListener('pointerleave',()=>set(null));addEventListener('blur',()=>set(null));
+ return{press(d){pressed=d;if(on)gsap.to(c,{scale:d?.72:1,duration:.45,ease:d?'power3.out':'back.out(3)'})}}})();
+// buttons lean toward the pointer
+if(matchMedia('(hover:hover) and (pointer:fine)').matches)$$('.btn,.chip,.ask .bar button').forEach(b=>{const xs=gsap.quickTo(b,'x',{duration:.5,ease:'power3'}),ys=gsap.quickTo(b,'y',{duration:.5,ease:'power3'});
+ b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();xs((e.clientX-r.left-r.width/2)*.22);ys((e.clientY-r.top-r.height/2)*.3)});b.addEventListener('pointerleave',()=>{xs(0);ys(0)})});
+// big headlines rise word by word as they arrive
+const split=el=>{el.setAttribute('aria-label',el.textContent.replace(/\s+/g,' ').trim());const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();
+  c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(!w.trim()){f.append(' ');return}const o=document.createElement('span');o.className='w';o.setAttribute('aria-hidden','true');const i=document.createElement('span');i.textContent=w;o.append(i);f.append(o)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')walk(c)});walk(el);return $$('.w>span',el)};
+$$('.sites h2,.me h2,.tw h2,.ask h2,.send h2,.svc-in h2,.me-t h3').forEach(h=>gsap.from(split(h),{yPercent:115,rotate:5,duration:1.15,ease:'power4.out',stagger:.055,scrollTrigger:{trigger:h,start:'top 84%'}}));
+// smooth scroll, and anchor links ride it
+const lenis=new Lenis({lerp:.11,wheelMultiplier:1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();lenis.scrollTo(t,{offset:0,duration:1.4})}));
+
+// 1. hero: words rise, tiles land, then drift with the pointer and scatter on scroll
+gsap.from('.hero h1 .w>span',{yPercent:40,opacity:0,filter:'blur(12px)',duration:1.1,ease:'power3.out',stagger:.06,delay:.1});
+gsap.from('.hero .rise',{y:24,duration:1,ease:'power3.out',stagger:.12,delay:.55});
+const tiles=$$('.tile');
+gsap.from(tiles,{scale:.4,opacity:0,duration:1.2,ease:'expo.out',stagger:{each:.05,from:'random'},delay:.2});
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,hero=$('.hero');
+const T=tiles.map(t=>{const d=+t.dataset.d;if(d<=.75)t.classList.add('far');return{el:t,d,x:0,y:0,r:0}});
+const S={px:0,py:0,mx:0,my:0};let down=null,vx=0,vy=0,lt=0;
+const M=135;let HW=0,HH=0;const base=()=>{HW=hero.clientWidth;HH=hero.clientHeight;T.forEach(t=>{t.bx=t.el.offsetLeft+t.el.offsetWidth/2;t.by=t.el.offsetTop+t.el.offsetHeight/2;t.hw=t.el.offsetWidth/2;t.hh=t.el.offsetHeight/2})};
+const wrap=(v,lo,size)=>((v-lo)%size+size)%size+lo;
+let TX=null;const tbox=()=>{const h=hero.getBoundingClientRect(),c=$('.hero-c').getBoundingClientRect();TX={l:c.left-h.left,r:c.right-h.left,t:c.top-h.top,b:c.bottom-h.top}};
+base();tbox();addEventListener('resize',()=>{base();tbox()});
+if(fine){
+ hero.addEventListener('pointermove',e=>{S.mx=e.clientX/innerWidth-.5;S.my=e.clientY/innerHeight-.5;if(!down)return;
+  const now=performance.now(),dt=Math.max(8,now-lt);vx=(e.clientX-down.lx)/dt*16;vy=(e.clientY-down.ly)/dt*16;down.lx=e.clientX;down.ly=e.clientY;lt=now;
+  const dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.abs(dx)+Math.abs(dy)>4)down.moved=true;S.px=down.px+dx;S.py=down.py+dy});
+ hero.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('a,button'))return;gsap.killTweensOf(S,'px,py');
+  down={x:e.clientX,y:e.clientY,lx:e.clientX,ly:e.clientY,px:S.px,py:S.py};lt=performance.now();vx=vy=0;hero.classList.add('grab');hero.setPointerCapture(e.pointerId);cur.press(true)});
+ const up=()=>{if(!down)return;if(down.moved)dl.push({event:'hero_drag'});down=null;hero.classList.remove('grab');cur.press(false);
+  gsap.to(S,{px:S.px+vx*18,py:S.py+vy*18,duration:1.6,ease:'expo.out'})};
+ hero.addEventListener('pointerup',up);hero.addEventListener('pointercancel',up);hero.addEventListener('lostpointercapture',up);
+ gsap.ticker.add(()=>{for(const t of T){const tx=(S.px+S.mx*-50)*t.d,ty=(S.py+S.my*-36)*t.d,ox=t.x;t.x+=(tx-t.x)*.1;t.y+=(ty-t.y)*.1;
+  t.r+=(gsap.utils.clamp(-9,9,(t.x-ox)*.5)-t.r)*.15;
+  const wx=wrap(t.bx+t.x,-M,HW+2*M)-t.bx,wy=wrap(t.by+t.y,-M,HH+2*M)-t.by;
+  t.el.style.translate=wx.toFixed(1)+'px '+wy.toFixed(1)+'px';t.el.style.rotate=t.r.toFixed(2)+'deg';
+  if(TX){const cx=t.bx+wx,cy=t.by+wy,hw=t.hw,hh=t.hh,dx=Math.max(TX.l-(cx+hw),(cx-hw)-TX.r,0),dy=Math.max(TX.t-(cy+hh),(cy-hh)-TX.b,0),dd=Math.hypot(dx,dy),k=Math.max(0,1-dd/90);
+   const f=k>.01?'blur('+(k*8).toFixed(1)+'px)':'';if(t.f!==f){t.f=f;t.el.style.filter=f;t.el.style.opacity=k>.01?(1-k*.55).toFixed(2):''}}}});
+}else{
+ T.forEach((t,i)=>gsap.to(t.el,{y:'+='+(6+i%3*3),duration:2.2+(i%4)*.4,ease:'sine.inOut',yoyo:true,repeat:-1,delay:i*.15}));
+}
+
+const rest=async()=>{const y=()=>new Promise(r=>setTimeout(r,0));
+// 2. WORK: the letters grow until the film behind them fills the screen, then four conceptual demos take turns
+const vids=$$('.wk-v'),FILMS=[['Vayu Space','Conceptual demo · Deeptech landing page · Bengaluru'],['Gati Motor Works','Conceptual demo · Custom automotive portal · Pune'],['Samay Watch Bench','Conceptual demo · Watch servicing & booking · Ahmedabad'],['Nakshatra Studio','Conceptual demo · Architecture & portfolio · Kolkata']];
+ScrollTrigger.create({trigger:'.wk',start:'top 120%',once:true,onEnter:()=>vids.forEach(v=>{v.src=v.dataset.src;v.load()})});
+ScrollTrigger.create({trigger:'.wk',start:'top bottom',end:'bottom top',onToggle:s=>vids.forEach(v=>s.isActive&&v.classList.contains('on')?v.play().catch(()=>{}):v.pause())});
+const wk=gsap.timeline({scrollTrigger:{trigger:'.wk',start:'top top',end:'bottom bottom',scrub:.6}});
+wk.to('.wk-mask span',{scale:phone?9:14,ease:'power2.in',duration:3})
+  .to('.wk-mask',{opacity:0,ease:'none',duration:1},2.2)
+  .to(['.wk-cap','.wk-shade'],{opacity:1,duration:.5},2.9);
+let film=0;const show=i=>{if(i===film)return;film=i;vids.forEach((v,k)=>{v.classList.toggle('on',k===i);if(k===i)v.play().catch(()=>{});else v.pause()});
+ $('.wk-n').textContent=FILMS[i][0];$('.wk-d').textContent=FILMS[i][1];$('.wk-i').textContent='0'+(i+1)+' / 0'+FILMS.length;gsap.fromTo('.wk-cap>div',{y:16,opacity:0},{y:0,opacity:1,duration:.6,ease:'power3.out'})};
+vids.forEach(v=>v.style.transition='opacity .6s');
+wk.to({},{duration:2.4},3.4);
+ScrollTrigger.create({trigger:'.wk',start:'top top',end:'bottom bottom',onUpdate:s=>{const p=s.progress;show(p<.64?0:p<.76?1:p<.88?2:3)}});
+
+ScrollTrigger.create({trigger:'.sites',start:'top 75%',end:'bottom 25%',toggleClass:{targets:document.body,className:'night'}});
+await y();
+// 3. sites: each conceptual demo slides over the last
+const pns=$$('.pn');
+pns.forEach((p,i)=>{const inn=$('.pn-in',p),nx=pns[i+1];
+ if(nx)gsap.fromTo(inn,{scale:1,yPercent:0,filter:'brightness(1) blur(0px)'},{scale:.86,yPercent:-4,filter:'brightness(.35) blur(2px)',ease:'none',scrollTrigger:{trigger:nx,start:'top bottom',end:'top top',scrub:true}});
+ gsap.fromTo($$('img,video',inn),{scale:1.18},{scale:1,ease:'none',scrollTrigger:{trigger:p,start:'top bottom',end:'top top',scrub:true}});
+ gsap.fromTo($('.pn-bar',p),{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{trigger:p,start:'top top',end:()=>'+='+innerHeight,scrub:true}});
+ gsap.from(split($('h3',p)),{yPercent:110,rotate:4,duration:1.1,ease:'power4.out',stagger:.06,scrollTrigger:{trigger:p,start:'top 35%'}});
+ gsap.from($('.pn-meta',p),{y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 30%'}})});
+{const g=document.querySelector('.mg-g'),d=[...document.querySelectorAll('.mg-dots i')];const on=()=>{const c=[...g.children],w=c[0].offsetWidth+12,n=Math.min(c.length-1,Math.round(g.scrollLeft/w));d.forEach((x,i)=>x.classList.toggle('on',i===n))};g.addEventListener('scroll',on,{passive:true});on()}
+$$('.gc').forEach(c=>{const v=$('video',c);if(!v)return;const on=()=>{if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('play')).catch(()=>{})},off=()=>{v.pause();c.classList.remove('play')};
+ if(matchMedia('(hover:hover)').matches){c.addEventListener('pointerenter',on);c.addEventListener('pointerleave',off)}
+ else new IntersectionObserver(es=>es[0].isIntersecting?on():off(),{threshold:.6}).observe(c)});
+gsap.from('.gc',{y:50,opacity:0,duration:1,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.mg',start:'top 80%'}});
+
+await y();
+// 4. decision: photo strips grow out from the words as you scroll
+$$('.dec .strip,.dec .face').forEach(s=>gsap.from(s,{clipPath:s.closest('.rev')?'inset(0 0 0 100% round 10px)':'inset(0 100% 0 0 round 10px)',ease:'none',scrollTrigger:{trigger:s,start:'top 92%',end:'top 50%',scrub:true}}));
+$$('.dec .wd').forEach(w=>gsap.from(w,{x:w.closest('.rev')?80:-80,opacity:0,ease:'none',scrollTrigger:{trigger:w,start:'top 95%',end:'top 60%',scrub:true}}));
+gsap.from('.dec .head img',{yPercent:70,ease:'none',scrollTrigger:{trigger:'.dec .head',start:'top 95%',end:'top 55%',scrub:true}});
+await y();
+// 5. services: each row runs, alternating direction, and leans into the scroll speed
+$$('.track').forEach((t,i)=>{const dir=i%2?1:-1,u=100/6;
+ const tw=gsap.fromTo(t,{xPercent:dir<0?0:-u},{xPercent:dir<0?-u:0,duration:14+i*2,ease:'none',repeat:-1});t._tw=tw;
+ ScrollTrigger.create({trigger:t,start:'top bottom',end:'bottom top',onUpdate:s=>{if(t.closest('.sv.open'))return;const v=Math.min(Math.abs(s.getVelocity())/300,4);gsap.to(tw,{timeScale:1+v,duration:.2,overwrite:true});gsap.to(tw,{timeScale:1,duration:1.2,delay:.25})}})});
+
+await y();
+// 6. about
+gsap.from('.me-ph',{clipPath:'inset(100% 0 0 0 round 10px)',duration:1.4,ease:'expo.out',scrollTrigger:{trigger:'.me-ph',start:'top 85%'}});
+gsap.from('.stats div',{y:30,opacity:0,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.stats',start:'top 85%'}});
+
+await y();
+// 7. conceptual scenarios: while the cards pass over the pinned title, it steps back to 30%
+gsap.timeline({scrollTrigger:{trigger:'.tw-cards',start:'top 62%',end:'bottom 38%',scrub:true}}).to('.tw h2',{opacity:.3,duration:.12,ease:'none'}).to('.tw h2',{opacity:.3,duration:.76}).to('.tw h2',{opacity:1,duration:.12,ease:'none'});
+$$('.q').forEach(q=>gsap.from(q,{y:120,rotate:'+=6',duration:1.2,ease:'power3.out',scrollTrigger:{trigger:q,start:'top 98%'}}));
+
+await y();
+// 8. ask: the amber panel unrolls from the top edge, then its contents drop in
+gsap.fromTo('.ask',{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'none',scrollTrigger:{trigger:'.ask',start:'top 85%',end:'top 15%',scrub:.6}});
+gsap.from('.ask>p,.ask form,.ask .eg,.ask .note',{y:-50,opacity:0,duration:1,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.ask',start:'top 35%'}});
+await y();
+// 10. let's talk: the letters rise
+gsap.from('.ltw',{yPercent:60,opacity:0,duration:1.2,ease:'power4.out',scrollTrigger:{trigger:'.lt',start:'top 90%'}});
+
+await y();
+// ---- signature details ----
+gsap.to('.prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+$$('.dec .row').forEach((r,i)=>gsap.fromTo(r,{x:(i%2?1:-1)*90},{x:0,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'top 55%',scrub:.8}}));
+$$('.dec .strip img').forEach(im=>gsap.fromTo(im,{scale:1.18,yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:im.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
+$$('.stats b').forEach(b=>{const m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;const o={v:0},n=+m[1];b.textContent='0'+m[2];
+ gsap.to(o,{v:n,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:b,start:'top bottom'},onUpdate:()=>b.textContent=Math.round(o.v)+m[2]})});
+gsap.to('.me-q em',{'--hl':'100%',duration:1.1,ease:'power2.inOut',scrollTrigger:{trigger:'.me-q',start:'top 75%'}});
+gsap.from('.me-q',{y:40,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'.me-q',start:'top 85%'}});
+if(matchMedia('(hover:hover)').matches)$$('.btn,.hd .chip').forEach(el=>{const x=gsap.quickTo(el,'x',{duration:.5,ease:'power3'}),y=gsap.quickTo(el,'y',{duration:.5,ease:'power3'});
+ el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.25);y((e.clientY-r.top-r.height/2)*.35)});
+ el.addEventListener('pointerleave',()=>{x(0);y(0)})});
+{const sk=gsap.quickTo('.sv-h .track','skewX',{duration:.5,ease:'power3'});let last=0;
+ ScrollTrigger.create({onUpdate:st=>{const v=gsap.utils.clamp(-8,8,st.getVelocity()/-300);if(Math.abs(v-last)>.2){sk(v);last=v}clearTimeout(sk.t);sk.t=setTimeout(()=>{sk(0);last=0},120)}})}
+};const go=()=>{rest().then(()=>setTimeout(()=>ScrollTrigger.refresh(),1200))};if(document.readyState==='complete')setTimeout(go,60);else addEventListener('load',()=>setTimeout(go,60));
+});
+</script>
+</body>
+</html>
